@@ -1,7 +1,7 @@
 {
- "version": "1.2.2",
- "notes": "Variation tree shows your path and the choices, sized to the board",
+ "version": "1.2.3",
+ "notes": "Tree: lines follow your branch, white/black blocks, board colours",
  "file": "app/index.html",
- "sha256": "964538145bc35ff6dcf33e51732e56ded9e6e825dfe378462700c1111847c72d",
- "size": 3175439
+ "sha256": "59694423b7e3dbb85985253c140b21b77405069d6c766ac5390b6f51d33734e3",
+ "size": 3176548
 }
