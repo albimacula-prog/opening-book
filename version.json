@@ -1,7 +1,7 @@
 {
- "version": "1.2.0",
- "notes": "Variation tree in lessons; update button",
+ "version": "1.2.1",
+ "notes": "Tree beside the board, Next button always in the same place",
  "file": "app/index.html",
- "sha256": "5057791223697525c21afda2fb2bb395d36db38430097dd6639c9e4a49a59396",
- "size": 3173924
+ "sha256": "c95d6d807007fc15b77d5166cdc4a3f2e8ff04224e7d4c0a8f2cc9f7841fdb72",
+ "size": 3174242
 }
