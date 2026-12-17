@@ -1,7 +1,7 @@
 {
- "version": "1.2.1",
- "notes": "Tree beside the board, Next button always in the same place",
+ "version": "1.2.2",
+ "notes": "Variation tree shows your path and the choices, sized to the board",
  "file": "app/index.html",
- "sha256": "c95d6d807007fc15b77d5166cdc4a3f2e8ff04224e7d4c0a8f2cc9f7841fdb72",
- "size": 3174242
+ "sha256": "964538145bc35ff6dcf33e51732e56ded9e6e825dfe378462700c1111847c72d",
+ "size": 3175439
 }
